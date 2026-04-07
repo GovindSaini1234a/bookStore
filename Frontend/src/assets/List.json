@@ -1,0 +1,56 @@
+[
+   {
+       "id":1,
+       "name":"The Great Gatsby",
+       "author":"F. Scott Fitzgerald",
+       "description":"A novel about the American dream and the decadence of the Jazz Age.",
+       "category":"Free",
+       "price":0,
+       "image":"https://m.media-amazon.com/images/I/81af+MCATTL.jpg"
+    },
+    {
+      "id":2,
+      "name":"To Kill a Mockingbird",
+      "author":"Harper Lee",
+      "description":"A novel about racial injustice in the Deep South.",
+      "category":"Free",
+      "price":0,
+      "image":"https://imgs.search.brave.com/Pau2w87KfXI05SSE6Y-RksZGBFMLylHZfEYu7gazy0Q/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pLmd1/aW0uY28udWsvaW1n/L3N0YXRpYy9zeXMt/aW1hZ2VzL0d1YXJk/aWFuL1BpeC9waWN0/dXJlcy8yMDEyLzIv/MS8xMzI4MTA1ODg3/MTkyL1RvLUtpbGwt/QS1Nb2NraW5nYmly/ZC1sb2ItMDAyLmpw/Zz93aWR0aD0zNzUm/ZHByPTEmcz1ub25l/JmNyb3A9bm9uZQ"
+    },
+    {
+      "id":3,
+      "name":"1984",
+      "author":"George Orwell",
+      "description":"A dystopian novel about a totalitarian regime that controls every aspect of life.",
+         "category":"Fiction",
+         "price":9.99,
+      "image":"https://m.media-amazon.com/images/I/71kxa1-0mfL.jpg"
+   } ,  
+   {
+      "id":4,
+      "name":"Pride and Prejudice",
+      "author":"Jane Austen",
+      "description":"A classic novel about love and social class in 19th century England.",
+         "category":"Romance",
+         "price":7.99,
+      "image":"https://m.media-amazon.com/images/I/81OthjkJBuL.jpg"
+   },
+   {
+      "id":5,
+      "name":"The Catcher in the Rye",
+      "author":"J.D. Salinger",
+      "description":"A novel about teenage rebellion and alienation.",
+         "category":"Free",
+         "price":0,
+      "image":"https://m.media-amazon.com/images/I/71Q1Iu4suSL.jpg"
+   },
+   {
+      "id":6,
+      "name":"The Hobbit",
+      "author":"J.R.R. Tolkien",
+      "description":"A fantasy novel about a hobbit's adventure to reclaim a treasure from a dragon.",
+      "category":"Free",
+      "price":0,
+      "image":"https://m.media-amazon.com/images/I/91b0C2YNSrL.jpg"
+   }
+]
